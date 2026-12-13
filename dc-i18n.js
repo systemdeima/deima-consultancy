@@ -11,11 +11,12 @@ const base=(document.currentScript&&document.currentScript.src||'').replace(/[^/
 function tr(raw){if(!L)return raw;const lead=raw.match(/^\s*/)[0],trail=raw.match(/\s*$/)[0],s=raw.replace(/\s+/g,' ').trim();
  if(!s||!/[A-Za-z]/.test(s))return raw;let o=T[s]?T[s][L-1]:null;
  if(o==null)for(const [re,fn] of P){const m=s.match(re);if(m){o=fn(m)[L-1];break}}
- return o==null?raw:lead+o+trail}
+ return o==null?raw:lead+o.replace(/ (→|↗)/g,'\u00a0$1')+trail}
 const ORIG=new WeakMap(),SHOWN=new WeakMap(),AO=new WeakMap(),ATTRS=['placeholder','aria-label','title','alt'];
 const skip=el=>!el||el.closest('script,style,[translate=no],.wbLang,textarea');
+const skipA=el=>!el||el.closest('script,style,[translate=no],.wbLang');
 function doText(n){const p=n.parentElement;if(skip(p))return;const cur=n.nodeValue;if(SHOWN.get(n)!==cur)ORIG.set(n,cur);const v=tr(ORIG.get(n));if(v!==cur)n.nodeValue=v;SHOWN.set(n,v)}
-function doAttrs(el){if(skip(el))return;let r=AO.get(el);if(!r){r={};AO.set(el,r)}for(const a of ATTRS){if(!el.hasAttribute(a))continue;const cur=el.getAttribute(a);if(!r[a]||r[a].shown!==cur)r[a]={o:cur};const v=tr(r[a].o);if(v!==cur)el.setAttribute(a,v);r[a].shown=v}}
+function doAttrs(el){if(skipA(el))return;let r=AO.get(el);if(!r){r={};AO.set(el,r)}for(const a of ATTRS){if(!el.hasAttribute(a))continue;const cur=el.getAttribute(a);if(!r[a]||r[a].shown!==cur)r[a]={o:cur};const v=tr(r[a].o);if(v!==cur)el.setAttribute(a,v);r[a].shown=v}}
 function walk(root){if(root.nodeType===3){doText(root);return}if(root.nodeType!==1)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode())doText(n);doAttrs(root);root.querySelectorAll('[placeholder],[aria-label],[title],[alt]').forEach(doAttrs)}
 const mo=new MutationObserver(ms=>{for(const m of ms){if(m.type==='childList')m.addedNodes.forEach(walk);else if(m.type==='characterData')doText(m.target);else doAttrs(m.target)}mo.takeRecords()});
 let fontsIn=false;
