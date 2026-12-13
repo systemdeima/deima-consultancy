@@ -11,6 +11,8 @@
 <meta property="og:image" content="https://deimagroup.pages.dev/consultancy/officer.jpg">
 <meta property="og:url" content="https://deimagroup.pages.dev/consultancy/">
 <meta name="theme-color" content="#0b2d5b">
+<script>try{var q=new URLSearchParams(location.search).get('lang'),l=q||localStorage.getItem('dcLang');if(l==='si'||l==='ta'){document.documentElement.classList.add('i18n-wait');setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},1500)}}catch(e){}</script>
+<style>.i18n-wait body{visibility:hidden}</style>
 <link rel="canonical" href="https://deimagroup.pages.dev/consultancy/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"EmploymentAgency","name":"Deima Consultancy (Pvt) Ltd","url":"https://deimagroup.pages.dev/consultancy/","logo":"https://deimagroup.pages.dev/consultancy/logo-sm.webp","email":"info@deimagroup.com","telephone":"+94112366966","parentOrganization":{"@type":"Organization","name":"Deima Group"},"description":"SLBFE-licensed foreign employment agency (licence no. 3533) for approved jobs in Japan, South Korea and Israel.","address":{"@type":"PostalAddress","streetAddress":"No 483, Galle Road","addressLocality":"Colombo 3","addressCountry":"LK"},"department":{"@type":"EmploymentAgency","name":"Deima Consultancy, Embilipitiya branch","address":{"@type":"PostalAddress","streetAddress":"No 62, 2nd Floor, Sampath Bank Building, Main Street","addressLocality":"Embilipitiya","addressCountry":"LK"}}}</script>
 <link rel="icon" href="icon.png">
@@ -54,10 +56,6 @@ section{padding:96px 0}
 <a href="#jobs" class="skip">Skip to open jobs</a>
 
 <style>
-#wipe{position:fixed;inset:0;z-index:100;background:#fff;display:grid;place-items:center;transition:opacity .5s .2s,visibility .5s .2s}
-#wipe.go{opacity:0;visibility:hidden}
-#wipe img{width:120px;animation:pop .7s var(--ease) both}
-@keyframes pop{from{transform:scale(.8) rotate(-20deg);opacity:0}}
 .util{background:var(--ink);color:#d9e4f5;font-size:14px}
 .util .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;min-height:40px;padding:4px 0}
 .util a{color:#fff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;min-height:36px}.util a:hover{text-decoration:underline}
@@ -88,7 +86,6 @@ html[lang=si] .card .k,html[lang=ta] .card .k{line-height:1.35}
 @media(max-width:600px){.brand small{display:none}.util .sp{display:none}.util .wrap{gap:4px 14px}.util .v{font-size:13px}}
 html[lang=si] .links,html[lang=ta] .links{display:none}html[lang=si] .menu,html[lang=ta] .menu{display:block;margin-inline-start:12px}html[lang=si] .nav.open .links,html[lang=ta] .nav.open .links{display:flex;position:absolute;top:72px;inset-inline:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:10px max(4vw,16px) 16px}html[lang=si] .nav .btn.cta,html[lang=ta] .nav .btn.cta{margin-inline-start:auto;font-size:14.5px}
 </style>
-<div id="wipe" aria-hidden="true"><img src="logo-sm.webp" alt="" width="120" height="120"></div>
 <div class="util"><div class="wrap">
   <span class="v">Licensed by SLBFE · Licence no. 3533</span>
   <a href="https://www.slbfe.lk/licensed-recruitment-agencies-in-sri-lanka" target="_blank" rel="noopener">Verify with SLBFE ↗</a>
@@ -465,7 +462,7 @@ footer small{display:block;width:100%;border-top:1px solid rgba(255,255,255,.15)
 </style>
 <div class="mbar" id="mbar"><a class="btn out" href="tel:+94112366966">Call</a><a class="btn go" href="#contact">Request a call back</a></div>
 
-<script src="dc-i18n.js"></script>
+<script src="dc-i18n.js" defer></script>
 <script>
 {
 const CFG=null/*DC_CFG*/||{url:"https://zxtidkmxwozhhqvzfcrc.supabase.co",key:"sb_publishable_SQND0yfkHnVU2PoYxK5ezA_n8GzQaso"};
@@ -476,8 +473,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 function rpc(fn,args){return fetch(CFG.url+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:CFG.key,'Content-Type':'application/json'},body:JSON.stringify(args||{})}).then(r=>r.json().then(j=>{if(!r.ok)throw new Error((j&&j.message)||'Error');return j}))}
 
 /* intro */
-const done=()=>{$('#wipe').classList.add('go');document.body.classList.add('on')};
-addEventListener('load',()=>setTimeout(done,RM?0:350));setTimeout(done,2500);
+requestAnimationFrame(()=>document.body.classList.add('on'));
 
 /* nav */
 const nav=$('#nav'),mbar=$('#mbar'),ct=$('#contact');addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>60);const r=ct.getBoundingClientRect();mbar.classList.toggle('on',scrollY>500&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
