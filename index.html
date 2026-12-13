@@ -8,10 +8,11 @@
 <meta name="description" content="Deima Consultancy (Pvt) Ltd, Colombo — SLBFE-licensed foreign employment agency, licence no. 3533. Approved jobs in Japan, South Korea and Israel, with training, documents and visa support.">
 <meta property="og:title" content="Deima Consultancy · Work abroad, the safe way">
 <meta property="og:description" content="SLBFE licence no. 3533. Approved jobs only, honest charges, one officer from interview to arrival.">
-<meta property="og:image" content="https://systemdeima.github.io/deima-consultancy/officer.jpg">
+<meta property="og:image" content="https://deimagroup.pages.dev/consultancy/officer.jpg">
+<meta property="og:url" content="https://deimagroup.pages.dev/consultancy/">
 <meta name="theme-color" content="#0b2d5b">
-<link rel="canonical" href="https://systemdeima.github.io/deima-consultancy/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"EmploymentAgency","name":"Deima Consultancy (Pvt) Ltd","url":"https://systemdeima.github.io/deima-consultancy/","logo":"https://systemdeima.github.io/deima-consultancy/logo-sm.webp","email":"info@deimagroup.com","telephone":"+94112366966","parentOrganization":{"@type":"Organization","name":"Deima Group"},"description":"SLBFE-licensed foreign employment agency (licence no. 3533) for approved jobs in Japan, South Korea and Israel.","address":{"@type":"PostalAddress","streetAddress":"No 483, Galle Road","addressLocality":"Colombo 3","addressCountry":"LK"},"department":{"@type":"EmploymentAgency","name":"Deima Consultancy, Embilipitiya branch","address":{"@type":"PostalAddress","streetAddress":"No 62, 2nd Floor, Sampath Bank Building, Main Street","addressLocality":"Embilipitiya","addressCountry":"LK"}}}</script>
+<link rel="canonical" href="https://deimagroup.pages.dev/consultancy/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EmploymentAgency","name":"Deima Consultancy (Pvt) Ltd","url":"https://deimagroup.pages.dev/consultancy/","logo":"https://deimagroup.pages.dev/consultancy/logo-sm.webp","email":"info@deimagroup.com","telephone":"+94112366966","parentOrganization":{"@type":"Organization","name":"Deima Group"},"description":"SLBFE-licensed foreign employment agency (licence no. 3533) for approved jobs in Japan, South Korea and Israel.","address":{"@type":"PostalAddress","streetAddress":"No 483, Galle Road","addressLocality":"Colombo 3","addressCountry":"LK"},"department":{"@type":"EmploymentAgency","name":"Deima Consultancy, Embilipitiya branch","address":{"@type":"PostalAddress","streetAddress":"No 62, 2nd Floor, Sampath Bank Building, Main Street","addressLocality":"Embilipitiya","addressCountry":"LK"}}}</script>
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -129,6 +130,7 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
 .route ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
 .route li{display:flex;gap:10px;align-items:center}
 .route .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.route .tip{font-size:14px;color:var(--muted);background:var(--sky);padding:10px 12px;border-radius:10px}.route .tip a{color:var(--ink);font-weight:700;white-space:nowrap}
 .route .btn{min-height:44px;font-size:14.5px;padding:0 14px;flex:1 1 auto}
 @media(max-width:980px){.hero .wrap{grid-template-columns:1fr;grid-template-areas:'a' 'p' 't';row-gap:28px}.hero .trust{margin-top:0}}
 @media(max-width:620px){.stage{grid-template-columns:1fr}#globe{height:260px;min-height:0}.route{border-inline-start:0;border-top:1px solid var(--line)}}
@@ -485,16 +487,16 @@ if(!RM){const cards=$$('#cards .card');addEventListener('scroll',()=>{if(innerWi
 /* ---------- destinations (facts from Deima Consultancy) ---------- */
 const C=[
  {id:'Japan',lat:35.68,lon:139.69,img:'japan.webp',work:'class.webp',walt:'A Japanese language class',alt:'Tokyo skyline at sunset',route:'Specified Skilled Worker and technical intern routes.',test:'JLPT / JFT',
-  prep:['JLPT / JFT language preparation','Skills tests and interview training','Visa, contract and pre-departure briefing'],docs:['JLPT or JFT result (if you have one)','Skills test result (if you have one)']},
+  prep:['JLPT / JFT language preparation','Skills tests and interview training','Visa, contract and pre-departure briefing'],docs:['JLPT or JFT result (if you have one)','Skills test result (if you have one)'],tip:'The Japan Foundation holds the JFT-Basic test in Colombo.',links:[['JFT-Basic ↗','https://www.jpf.go.jp/jft-basic/e/'],['JLPT ↗','https://www.jlpt.jp/e/']]},
  {id:'South Korea',lat:37.57,lon:126.98,img:'korea.webp',work:'factory.webp',walt:'A factory worker in a hard hat',alt:'Seoul at dusk',route:'Employment Permit System (EPS) jobs in manufacturing and more.',test:'EPS-TOPIK',
-  prep:['EPS-TOPIK language preparation','Document checks and registration','Contract explained before you sign'],docs:['EPS-TOPIK result (if you have one)']},
+  prep:['EPS-TOPIK language preparation','Document checks and registration','Contract explained before you sign'],docs:['EPS-TOPIK result (if you have one)'],tip:'HRD Korea runs EPS-TOPIK and publishes free official study books.',links:[['HRD Korea EPS ↗','https://www.hrdkorea.or.kr/ENG/4/3']]},
  {id:'Israel',lat:32.08,lon:34.78,img:'israel.webp',alt:'A worker checking vegetables in a greenhouse',route:'Caregiving, agriculture and construction under approved programmes.',test:'',
   prep:['Medical and police reports on time','Embassy labour-section contacts','Support while you work abroad'],docs:['Certificates for caregiving, farm or building work (if you have them)']}];
 let cur=0,JOBS=null;
 $('#tabs').innerHTML=C.map((c,i)=>`<button role="tab" type="button" data-i="${i}" aria-selected="${i===0}">${c.id}</button>`).join('');
 const countFor=id=>JOBS?JOBS.filter(j=>(j.country||'').toLowerCase()===id.toLowerCase()).length:null;
 function drawRoute(){const c=C[cur],n=countFor(c.id);
- $('#route').innerHTML=`<div class="ph"><img src="${c.img}" alt="${c.alt}">${c.work?`<img class="wk" src="${c.work}" alt="${c.walt}">`:''}</div><h3>${c.id}</h3><p>${c.route}</p><ul>${c.prep.map(p=>`<li class="v">${p}</li>`).join('')}</ul>
+ $('#route').innerHTML=`<div class="ph"><img src="${c.img}" alt="${c.alt}">${c.work?`<img class="wk" src="${c.work}" alt="${c.walt}">`:''}</div><h3>${c.id}</h3><p>${c.route}</p><ul>${c.prep.map(p=>`<li class="v">${p}</li>`).join('')}</ul>${c.tip?`<p class="tip">${c.tip} ${c.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener" translate="no">${l[0]}</a>`).join(' · ')}</p>`:''}
  <div class="row"><a class="btn go" href="#jobs" data-jump="${c.id}">${n==null?'See open jobs →':n?'Approved jobs <span translate="no">'+n+'</span>':'Get a job alert'}</a><a class="btn out" href="#docs" data-doc="${c.id}">Document checklist</a></div>`}
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
 $('#route').addEventListener('click',e=>{const j=e.target.closest('[data-jump]'),d=e.target.closest('[data-doc]');if(j)setFilter(j.dataset.jump);if(d)setDoc(d.dataset.doc)});
