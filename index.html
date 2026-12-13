@@ -218,7 +218,7 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
 <section class="check" id="check">
   <div class="wrap grid">
     <div class="rv"><span class="tag">Your safety first</span><h2 style="margin-top:14px">Check an offer before you pay</h2><p class="lead">Five quick questions about any job offer — from us or anyone else. Foreign employment changes lives. It should never put yours at risk.</p>
-      <div class="ph reveal"><img src="stamp.jpg" alt="An approved stamp being placed on a visa application" loading="lazy"></div></div>
+      <div class="ph reveal"><img src="stamp.webp" alt="An approved stamp being placed on a visa application" loading="lazy"></div></div>
     <div class="quiz rv" id="quiz">
       <div id="qs"></div>
       <div class="verdict" id="verdict" aria-live="polite">Answer the questions to see the result.</div>
@@ -242,6 +242,7 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
 .docs .ph{border-radius:22px;overflow:hidden;aspect-ratio:4/3}
 .docs .ph img{width:100%;height:100%;object-fit:cover}
 .note{font-size:14px;color:var(--muted);margin-top:12px}
+@media print{body.printing>*:not(#docs){display:none!important}body.printing #docs{padding:0}body.printing #docs .ph,body.printing #docs .row,body.printing #docs .lead{display:none}body.printing .rv{opacity:1;transform:none}}
 @media(max-width:900px){.docs .grid{grid-template-columns:1fr}.docs .ph{order:-1;aspect-ratio:16/9}}
 </style>
 <section class="docs" id="docs">
@@ -252,11 +253,11 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
         <div class="chips" id="dcountry" aria-label="Country for the checklist"></div>
         <div id="dlist"></div>
         <div class="prog" style="margin-top:14px"><span id="dcount">0 / 0</span><span class="bar"><i id="dbar"></i></span></div>
-        <div class="row"><a class="btn go" id="dwa" href="#" target="_blank" rel="noopener">Send to my WhatsApp</a><button class="btn out" id="dcopy" type="button">Copy list</button><button class="btn out" id="dreset" type="button">Clear ticks</button></div>
+        <div class="row"><a class="btn go" id="dwa" href="#" target="_blank" rel="noopener">Send to my WhatsApp</a><button class="btn out" id="dcopy" type="button">Copy list</button><button class="btn out" id="dprint" type="button">Print list</button><button class="btn out" id="dreset" type="button">Clear ticks</button></div>
         <p class="note">Your officer confirms the final list for your job. Medical and police reports are done later, at the approval step.</p>
       </div>
     </div>
-    <div class="ph reveal"><img src="docs.jpg" alt="A work visa application form on a clipboard" loading="lazy"></div>
+    <div class="ph reveal"><img src="docs.webp" alt="A work visa application form on a clipboard" loading="lazy"></div>
   </div>
 </section>
 
@@ -282,10 +283,10 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
   <div class="wrap grid">
     <div class="side rv"><h2>Four steps, one officer</h2><p class="lead">Your officer follows your file from the first day. You can see every step in the Deima applicant app.</p><a class="btn ink mag" style="margin-top:24px" href="https://deimagroup.pages.dev/applicant">Open the applicant app →</a></div>
     <div class="stack" id="cards">
-      <div class="card"><div class="ph reveal"><img src="docs.jpg" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">1</b>Register and bring your documents</span><dl><dt>You</dt><dd>Visit an office or register in the app with your passport, NIC, photos and experience letters.</dd><dt>We</dt><dd>Check every document, open your file and give you one officer.</dd></dl></div></div>
-      <div class="card"><div class="ph reveal"><img src="class.jpg" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">2</b>Interview and training</span><dl><dt>You</dt><dd>Prepare for the language test and practise the interview.</dd><dt>We</dt><dd>Language and skills preparation, mock interviews and what to expect — with classes at Westbrook Campus if you need them.</dd></dl></div></div>
-      <div class="card"><div class="ph reveal"><img src="stamp.jpg" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">3</b>Approval, medical and contract</span><dl><dt>You</dt><dd>Do your medical and police reports, and sign only when everything is clear.</dd><dt>We</dt><dd>The job order is approved by SLBFE, and your contract is explained before you sign.</dd></dl></div></div>
-      <div class="card"><div class="ph reveal"><img src="airport.jpg" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">4</b>Fly with support</span><dl><dt>You</dt><dd>Attend the pre-departure briefing and keep your officer’s number.</dd><dt>We</dt><dd>SLBFE registration and insurance, a pre-departure briefing, your ticket — and a number to call after you land.</dd></dl></div></div>
+      <div class="card"><div class="ph reveal"><img src="docs.webp" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">1</b>Register and bring your documents</span><dl><dt>You</dt><dd>Visit an office or register in the app with your passport, NIC, photos and experience letters.</dd><dt>We</dt><dd>Check every document, open your file and give you one officer.</dd></dl></div></div>
+      <div class="card"><div class="ph reveal"><img src="class.webp" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">2</b>Interview and training</span><dl><dt>You</dt><dd>Prepare for the language test and practise the interview.</dd><dt>We</dt><dd>Language and skills preparation, mock interviews and what to expect — with classes at Westbrook Campus if you need them.</dd></dl></div></div>
+      <div class="card"><div class="ph reveal"><img src="stamp.webp" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">3</b>Approval, medical and contract</span><dl><dt>You</dt><dd>Do your medical and police reports, and sign only when everything is clear.</dd><dt>We</dt><dd>The job order is approved by SLBFE, and your contract is explained before you sign.</dd></dl></div></div>
+      <div class="card"><div class="ph reveal"><img src="airport.webp" alt="" loading="lazy"></div><div class="c"><span class="k"><b translate="no">4</b>Fly with support</span><dl><dt>You</dt><dd>Attend the pre-departure briefing and keep your officer’s number.</dd><dt>We</dt><dd>SLBFE registration and insurance, a pre-departure briefing, your ticket — and a number to call after you land.</dd></dl></div></div>
     </div>
   </div>
 </section>
@@ -327,8 +328,8 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
   <div class="wrap">
     <div class="sec-h rv"><div><span class="tag">Part of Deima Group</span><h2 style="margin-top:14px">One group, every step</h2><p class="lead">Language classes, tickets and your new career can be planned together.</p></div></div>
     <div class="bento">
-      <a class="bx rv" href="https://deimagroup.pages.dev/westbrook/"><img src="westbrook.jpg" alt="" loading="lazy"><div><h3>Westbrook Campus</h3><p>Japanese, Korean and English courses</p><span>Prepare for your language test →</span></div></a>
-      <a class="bx rv" href="https://systemdeima.github.io/deima-travels-new/"><img src="travels.jpg" alt="" loading="lazy"><div><h3>Deima Travels</h3><p>Air tickets and travel</p><span>Book your ticket with the group →</span></div></a>
+      <a class="bx rv" href="https://deimagroup.pages.dev/westbrook/"><img src="westbrook.webp" alt="" loading="lazy"><div><h3>Westbrook Campus</h3><p>Japanese, Korean and English courses</p><span>Prepare for your language test →</span></div></a>
+      <a class="bx rv" href="https://systemdeima.github.io/deima-travels-new/"><img src="travels.webp" alt="" loading="lazy"><div><h3>Deima Travels</h3><p>Air tickets and travel</p><span>Book your ticket with the group →</span></div></a>
     </div>
   </div>
 </section>
@@ -402,7 +403,7 @@ input[type=checkbox]{min-height:0;padding:0;width:20px;height:20px}
         <label class="ck full"><input type="checkbox" id="f-ok"><span>Deima Consultancy may contact me about this enquiry by phone, WhatsApp or email.</span></label>
         <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><button class="btn go mag" type="submit" id="f-go">Request a call back →</button><span class="msg" id="f-say" role="status"></span></div>
       </form>
-      <div class="offc reveal"><img src="officer.jpg" alt="An officer welcoming an applicant with a handshake" loading="lazy"></div>
+      <div class="offc reveal"><img src="officer.webp" alt="An officer welcoming an applicant with a handshake" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -449,7 +450,7 @@ footer small{display:block;width:100%;border-top:1px solid rgba(255,255,255,.15)
 <script src="dc-i18n.js"></script>
 <script>
 {
-const CFG={url:"https://zxtidkmxwozhhqvzfcrc.supabase.co",key:"sb_publishable_SQND0yfkHnVU2PoYxK5ezA_n8GzQaso"};
+const CFG=null/*DC_CFG*/||{url:"https://zxtidkmxwozhhqvzfcrc.supabase.co",key:"sb_publishable_SQND0yfkHnVU2PoYxK5ezA_n8GzQaso"};
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -478,11 +479,11 @@ if(!RM){const cards=$$('#cards .card');addEventListener('scroll',()=>{if(innerWi
 
 /* ---------- destinations (facts from Deima Consultancy) ---------- */
 const C=[
- {id:'Japan',lat:35.68,lon:139.69,img:'japan.jpg',work:'class.jpg',walt:'A Japanese language class',alt:'Tokyo skyline at sunset',route:'Specified Skilled Worker and technical intern routes.',test:'JLPT / JFT',
+ {id:'Japan',lat:35.68,lon:139.69,img:'japan.webp',work:'class.webp',walt:'A Japanese language class',alt:'Tokyo skyline at sunset',route:'Specified Skilled Worker and technical intern routes.',test:'JLPT / JFT',
   prep:['JLPT / JFT language preparation','Skills tests and interview training','Visa, contract and pre-departure briefing'],docs:['JLPT or JFT result (if you have one)','Skills test result (if you have one)']},
- {id:'South Korea',lat:37.57,lon:126.98,img:'korea.jpg',work:'factory.jpg',walt:'A factory worker in a hard hat',alt:'Seoul at dusk',route:'Employment Permit System (EPS) jobs in manufacturing and more.',test:'EPS-TOPIK',
+ {id:'South Korea',lat:37.57,lon:126.98,img:'korea.webp',work:'factory.webp',walt:'A factory worker in a hard hat',alt:'Seoul at dusk',route:'Employment Permit System (EPS) jobs in manufacturing and more.',test:'EPS-TOPIK',
   prep:['EPS-TOPIK language preparation','Document checks and registration','Contract explained before you sign'],docs:['EPS-TOPIK result (if you have one)']},
- {id:'Israel',lat:32.08,lon:34.78,img:'israel.jpg',alt:'A worker checking vegetables in a greenhouse',route:'Caregiving, agriculture and construction under approved programmes.',test:'',
+ {id:'Israel',lat:32.08,lon:34.78,img:'israel.webp',alt:'A worker checking vegetables in a greenhouse',route:'Caregiving, agriculture and construction under approved programmes.',test:'',
   prep:['Medical and police reports on time','Embassy labour-section contacts','Support while you work abroad'],docs:['Certificates for caregiving, farm or building work (if you have them)']}];
 let cur=0,JOBS=null;
 $('#tabs').innerHTML=C.map((c,i)=>`<button role="tab" type="button" data-i="${i}" aria-selected="${i===0}">${c.id}</button>`).join('');
@@ -546,6 +547,7 @@ function count(){const all=[...items().base,...items().extra],n=all.filter(t=>ti
  const txt='Deima Consultancy — documents for '+dc+':\n'+all.map(t=>(ticks[t]?'✅ ':'⬜ ')+t).join('\n')+'\nSLBFE licence no. 3533 · +94 11 2 366 966';$('#dwa').href='https://wa.me/?text='+encodeURIComponent(txt);$('#dwa').dataset.txt=txt}
 $('#dlist').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;ticks[k]=e.target.checked;store.set('dcDocT',ticks);count()});
 $('#dcopy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText($('#dwa').dataset.txt).then(()=>{$('#dcopy').textContent='Copied ✓';setTimeout(()=>$('#dcopy').textContent='Copy list',1500)}).catch(()=>{})};
+$('#dprint').onclick=()=>{document.body.classList.add('printing');window.print();setTimeout(()=>document.body.classList.remove('printing'),500)};
 $('#dreset').onclick=()=>{ticks={};store.set('dcDocT',ticks);drawDocs()};
 drawDocs();
 
@@ -557,7 +559,7 @@ $('#enq').addEventListener('submit',e=>{e.preventDefault();const v=id=>$(id).val
  if(!$('#f-ok').checked)return say('Please tick the box so we are allowed to call you back.','err');
  const msg=['Interested in: '+v('#f-int'),'Office: '+v('#f-br'),v('#f-msg')].filter(Boolean).join(' · ');
  const go=$('#f-go');go.disabled=true;go.textContent='Sending…';
- rpc('web_enquiry',{p:{co:'cons',name,phone,email:v('#f-email'),msg}}).then(ref=>{$('#enq').reset();go.textContent='Sent ✓';say('Thank you, '+name.split(' ')[0]+'! An officer will call you on '+phone+' within one working day.','good')})
+ rpc('web_enquiry',{p:{co:'cons',name,phone,email:v('#f-email'),msg}}).then(ref=>{$('#enq').reset();go.textContent='Sent ✓';say('Thank you, '+name.split(' ')[0]+'! An officer will call you on '+phone+' within one working day.','good');if(typeof ref==='string'&&ref){const r=document.createElement('p');r.className='msg';r.innerHTML='Your reference: <b translate="no"></b>';r.querySelector('b').textContent=ref;$('#f-say').after(r)}})
  .catch(err=>{go.disabled=false;go.textContent='Request a call back →';say(/already|Too many/.test(err.message)?err.message:'That did not go through. Please check your internet and try again.','err')})});
 
 /* ---------- feedback: turns a "no" into a question an officer answers ---------- */
