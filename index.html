@@ -8,8 +8,10 @@
 <meta name="description" content="Deima Consultancy (Pvt) Ltd, Colombo — SLBFE-licensed foreign employment agency, licence no. 3533. Approved jobs in Japan, South Korea and Israel, with training, documents and visa support.">
 <meta property="og:title" content="Deima Consultancy · Work abroad, the safe way">
 <meta property="og:description" content="SLBFE licence no. 3533. Approved jobs only, honest charges, one officer from interview to arrival.">
-<meta property="og:image" content="officer.jpg">
+<meta property="og:image" content="https://systemdeima.github.io/deima-consultancy/officer.jpg">
 <meta name="theme-color" content="#0b2d5b">
+<link rel="canonical" href="https://systemdeima.github.io/deima-consultancy/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EmploymentAgency","name":"Deima Consultancy (Pvt) Ltd","url":"https://systemdeima.github.io/deima-consultancy/","logo":"https://systemdeima.github.io/deima-consultancy/logo-sm.webp","email":"info@deimagroup.com","telephone":"+94112366966","parentOrganization":{"@type":"Organization","name":"Deima Group"},"description":"SLBFE-licensed foreign employment agency (licence no. 3533) for approved jobs in Japan, South Korea and Israel.","address":{"@type":"PostalAddress","streetAddress":"No 483, Galle Road","addressLocality":"Colombo 3","addressCountry":"LK"},"department":{"@type":"EmploymentAgency","name":"Deima Consultancy, Embilipitiya branch","address":{"@type":"PostalAddress","streetAddress":"No 62, 2nd Floor, Sampath Bank Building, Main Street","addressLocality":"Embilipitiya","addressCountry":"LK"}}}</script>
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -35,6 +37,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}
 .ok{color:var(--green)}
 .v::before{content:"";display:inline-block;width:18px;height:18px;flex:none;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/14px no-repeat}
 section{padding:96px 0}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px}.skip:focus{left:8px}
 .sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px;margin-bottom:36px}
 :focus-visible{outline:3px solid var(--green);outline-offset:3px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
@@ -43,6 +46,7 @@ section{padding:96px 0}
 </style>
 </head>
 <body>
+<a href="#jobs" class="skip">Skip to open jobs</a>
 
 <style>
 #wipe{position:fixed;inset:0;z-index:100;background:#fff;display:grid;place-items:center;transition:opacity .5s .2s,visibility .5s .2s}
@@ -82,7 +86,7 @@ html[lang=si] .links a,html[lang=ta] .links a{font-size:13.5px;line-height:1.25;
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Deima Consultancy home"><img src="logo-sm.webp" alt="Deima Consultancy seal" width="52" height="52"><span><b>Deima Consultancy</b><small>Part of Deima Group</small></span></a>
     <nav class="links" id="links" aria-label="Main">
-      <a href="#jobs">Open jobs</a><a href="#check">Check an offer</a><a href="#docs">Documents</a><a href="#how">How it works</a><a href="#contact">Contact</a>
+      <a href="#jobs">Open jobs</a><a href="#check">Check an offer</a><a href="#docs">Documents</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
     </nav>
     <a class="btn go cta mag" href="#contact">Request a call back</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -117,6 +121,7 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
 .route{padding:18px 22px 22px;display:flex;flex-direction:column;gap:12px;border-inline-start:1px solid var(--line)}
 .route .ph{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--sky2)}
 .route .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.route .ph .wk{position:absolute;right:10px;bottom:10px;width:34%;height:auto;aspect-ratio:1;border-radius:12px;border:3px solid #fff;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
 .route h3{font-size:24px}
 .route p{color:var(--muted);font-size:15px}
 .route ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:15px}
@@ -175,6 +180,11 @@ html[lang=si] .hero h1,html[lang=ta] .hero h1{font-size:clamp(32px,4.2vw,52px)!i
 .empty{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px;align-items:center;padding:26px;border-radius:18px;background:var(--sky);border:1px dashed var(--sky2)}
 .empty .ic{width:52px;height:52px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:24px;color:var(--ink)}
 .empty p{color:var(--muted);font-size:15px;margin-top:4px}
+.empty.alert{grid-template-columns:auto minmax(0,1fr)}
+.al{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr) auto;gap:8px;margin-top:14px;background:none;border:0;padding:0;box-shadow:none;border-radius:0}
+.al input,.al select{min-height:46px}
+@media(max-width:900px){.al{grid-template-columns:1fr}}
+@media(max-width:700px){.empty.alert{grid-template-columns:1fr}.empty.alert .ic{display:none}}
 @media(max-width:700px){.empty{grid-template-columns:1fr}}
 </style>
 <section class="jobs" id="jobs">
@@ -348,6 +358,29 @@ input[type=checkbox]{min-height:0;padding:0;width:20px;height:20px}
 .msg{font-weight:600;color:var(--ink)}.msg.err{color:var(--warn)}.msg.good{color:#14571d}
 @media(max-width:900px){.contact .grid{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:20px}}
 </style>
+<style>
+.faq .grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:800 18px/1.35 Manrope,"Noto Sans",sans-serif;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--green);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;color:var(--muted);max-width:44em}
+@media(max-width:900px){.faq .grid{grid-template-columns:1fr;gap:20px}}
+</style>
+<section class="faq" id="faq">
+  <div class="wrap grid">
+    <div class="rv"><span class="tag">Straight answers</span><h2 style="margin-top:14px">Questions workers ask us</h2><p class="lead">Still unsure? An officer will answer any question, free.</p></div>
+    <div class="rv">
+      <details open><summary>How do I know Deima Consultancy is real?</summary><p>We are licensed by the Sri Lanka Bureau of Foreign Employment, licence no. 3533. You can verify it with SLBFE, and visit our offices in Colombo and Embilipitiya.</p></details>
+      <details><summary>How much do I pay?</summary><p>Only the recruitment charge approved by SLBFE — never more. Pay only at our office or into the company bank account, and always take a receipt. Your officer explains every charge in writing.</p></details>
+      <details><summary>Will you ever ask for money by phone?</summary><p>Never. We never ask for money by phone or message. If someone does, do not pay — call our office.</p></details>
+      <details><summary>Do I need to speak the language?</summary><p>Japan jobs need a JLPT or JFT result and Korea jobs need EPS-TOPIK. We prepare you, with classes at Westbrook Campus if you need them.</p></details>
+      <details><summary>What help do I get after I land?</summary><p>You get a number to call after you land, plus embassy labour-section contacts and your officer, one tap away in the applicant app.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact" style="position:relative;overflow:hidden">
   <div class="blob" aria-hidden="true"></div>
   <div class="wrap grid">
@@ -406,8 +439,13 @@ footer small{display:block;width:100%;border-top:1px solid rgba(255,255,255,.15)
     <small>© 2026 Deima Consultancy · Deima Group<br><span translate="no">Photos: Adobe Stock · Japan video: Deima Travels</span></small>
   </div>
 </footer>
+<style>
+.mbar{display:none}
+@media(max-width:700px){.mbar{position:fixed;inset:auto 0 0;z-index:70;display:grid;grid-template-columns:1fr 1.4fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+ .mbar.on{transform:none}.mbar .btn{min-height:46px;font-size:15px}body{padding-bottom:70px}}
+</style>
+<div class="mbar" id="mbar"><a class="btn out" href="tel:+94112366966">Call</a><a class="btn go" href="#contact">Request a call back</a></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="dc-i18n.js"></script>
 <script>
 {
@@ -423,7 +461,7 @@ const done=()=>{$('#wipe').classList.add('go');document.body.classList.add('on')
 addEventListener('load',()=>setTimeout(done,RM?0:350));setTimeout(done,2500);
 
 /* nav */
-const nav=$('#nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
+const nav=$('#nav'),mbar=$('#mbar'),ct=$('#contact');addEventListener('scroll',()=>{nav.classList.toggle('solid',scrollY>60);const r=ct.getBoundingClientRect();mbar.classList.toggle('on',scrollY>500&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
 $('#menu').onclick=()=>{const o=nav.classList.toggle('open');$('#menu').setAttribute('aria-expanded',o)};
 $('#links').addEventListener('click',e=>{if(e.target.closest('a'))nav.classList.remove('open')});
 
@@ -440,9 +478,9 @@ if(!RM){const cards=$$('#cards .card');addEventListener('scroll',()=>{if(innerWi
 
 /* ---------- destinations (facts from Deima Consultancy) ---------- */
 const C=[
- {id:'Japan',lat:35.68,lon:139.69,img:'japan.jpg',alt:'Tokyo skyline at sunset',route:'Specified Skilled Worker and technical intern routes.',test:'JLPT / JFT',
+ {id:'Japan',lat:35.68,lon:139.69,img:'japan.jpg',work:'class.jpg',walt:'A Japanese language class',alt:'Tokyo skyline at sunset',route:'Specified Skilled Worker and technical intern routes.',test:'JLPT / JFT',
   prep:['JLPT / JFT language preparation','Skills tests and interview training','Visa, contract and pre-departure briefing'],docs:['JLPT or JFT result (if you have one)','Skills test result (if you have one)']},
- {id:'South Korea',lat:37.57,lon:126.98,img:'korea.jpg',alt:'Seoul at dusk',route:'Employment Permit System (EPS) jobs in manufacturing and more.',test:'EPS-TOPIK',
+ {id:'South Korea',lat:37.57,lon:126.98,img:'korea.jpg',work:'factory.jpg',walt:'A factory worker in a hard hat',alt:'Seoul at dusk',route:'Employment Permit System (EPS) jobs in manufacturing and more.',test:'EPS-TOPIK',
   prep:['EPS-TOPIK language preparation','Document checks and registration','Contract explained before you sign'],docs:['EPS-TOPIK result (if you have one)']},
  {id:'Israel',lat:32.08,lon:34.78,img:'israel.jpg',alt:'A worker checking vegetables in a greenhouse',route:'Caregiving, agriculture and construction under approved programmes.',test:'',
   prep:['Medical and police reports on time','Embassy labour-section contacts','Support while you work abroad'],docs:['Certificates for caregiving, farm or building work (if you have them)']}];
@@ -450,8 +488,8 @@ let cur=0,JOBS=null;
 $('#tabs').innerHTML=C.map((c,i)=>`<button role="tab" type="button" data-i="${i}" aria-selected="${i===0}">${c.id}</button>`).join('');
 const countFor=id=>JOBS?JOBS.filter(j=>(j.country||'').toLowerCase()===id.toLowerCase()).length:null;
 function drawRoute(){const c=C[cur],n=countFor(c.id);
- $('#route').innerHTML=`<div class="ph"><img src="${c.img}" alt="${c.alt}"></div><h3>${c.id}</h3><p>${c.route}</p><ul>${c.prep.map(p=>`<li class="v">${p}</li>`).join('')}</ul>
- <div class="row"><a class="btn go" href="#jobs" data-jump="${c.id}">${n==null?'See open jobs →':'Approved jobs <span translate="no">'+n+'</span>'}</a><a class="btn out" href="#docs" data-doc="${c.id}">Document checklist</a></div>`}
+ $('#route').innerHTML=`<div class="ph"><img src="${c.img}" alt="${c.alt}">${c.work?`<img class="wk" src="${c.work}" alt="${c.walt}">`:''}</div><h3>${c.id}</h3><p>${c.route}</p><ul>${c.prep.map(p=>`<li class="v">${p}</li>`).join('')}</ul>
+ <div class="row"><a class="btn go" href="#jobs" data-jump="${c.id}">${n==null?'See open jobs →':n?'Approved jobs <span translate="no">'+n+'</span>':'Get a job alert'}</a><a class="btn out" href="#docs" data-doc="${c.id}">Document checklist</a></div>`}
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
 $('#route').addEventListener('click',e=>{const j=e.target.closest('[data-jump]'),d=e.target.closest('[data-doc]');if(j)setFilter(j.dataset.jump);if(d)setDoc(d.dataset.doc)});
 let globeTo=()=>{};
@@ -466,8 +504,15 @@ $('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b
 function renderJobs(){const g=$('#jobList');
  if(JOBS===false){g.innerHTML=`<div class="empty"><span class="ic">i</span><div><b>Live jobs could not load here.</b><p>Please call us or request a call back, and an officer will tell you the approved jobs open today.</p></div><a class="btn go" href="#contact">Request a call back →</a></div>`;return}
  const list=(JOBS||[]).filter(j=>filt==='All'||(j.country||'').toLowerCase()===filt.toLowerCase());
- if(!list.length){g.innerHTML=`<div class="empty"><span class="ic">✓</span><div><b>No approved jobs right now. Talk to an officer and we will tell you as soon as one opens.</b></div><a class="btn go" href="#contact">Talk to an officer</a></div>`;return}
+ if(!list.length){const where=filt==='All'?'Not sure yet':filt;g.innerHTML=`<div class="empty alert"><span class="ic">🔔</span><div><b>No approved jobs right now. Talk to an officer and we will tell you as soon as one opens.</b><p>Leave your number and we will call you when an approved job opens.</p>
+ <form class="al" id="al" novalidate><input id="al-n" placeholder="Full name *" autocomplete="name"><input id="al-p" placeholder="Phone or WhatsApp *" type="tel" inputmode="tel" autocomplete="tel"><select id="al-c">${['Not sure yet',...C.map(c=>c.id)].map(x=>`<option value="${x}" ${x===where?'selected':''}>${x}</option>`).join('')}</select><button class="btn go" type="submit" id="al-go">Tell me when a job opens</button></form><p class="msg" id="al-say" role="status"></p></div></div>`;return}
  g.innerHTML=list.map(j=>`<article class="job"><span class="okb">✓ SLBFE approved</span><b>${esc(j.name)}</b><div class="tg">${j.country?'<span>'+esc(j.country)+'</span>':''}${j.visa?'<span>'+esc(j.visa)+'</span>':''}</div><button class="btn out" type="button" data-job="${esc(j.name)}" data-c="${esc(j.country||'')}">I’m interested →</button></article>`).join('')}
+$('#jobList').addEventListener('submit',e=>{if(e.target.id!=='al')return;e.preventDefault();const n=$('#al-n').value.trim(),ph=$('#al-p').value.trim(),c=$('#al-c').value,m=$('#al-say');
+ if(!n){m.className='msg err';m.textContent='Please add your name so we know who to call.';return}
+ if(ph.replace(/\D/g,'').length<9){m.className='msg err';m.textContent='That phone number looks a little short. We need one we can call or WhatsApp.';return}
+ const b=$('#al-go');b.disabled=true;b.textContent='Sending…';
+ rpc('web_enquiry',{p:{co:'cons',name:n,phone:ph,msg:'Job alert: please call me when an approved job opens. Interested in: '+c}}).then(()=>{$('#al').remove();m.className='msg good';m.textContent='Done. An officer will call you when an approved job opens.'})
+ .catch(err=>{b.disabled=false;b.textContent='Tell me when a job opens';m.className='msg err';m.textContent=/already|Too many/.test(err.message)?err.message:'That did not go through. Please check your internet and try again.'})});
 $('#jobList').addEventListener('click',e=>{const b=e.target.closest('[data-job]');if(!b)return;$('#f-msg').value='Job: '+b.dataset.job;const o=[...$('#f-int').options].find(o=>o.value===b.dataset.c);if(o)$('#f-int').value=o.value;location.hash='#contact';$('#f-name').focus({preventScroll:true})});
 chips();
 rpc('public_jobs').then(l=>{JOBS=Array.isArray(l)?l:[];chips();renderJobs();drawRoute()}).catch(()=>{JOBS=false;renderJobs()});
@@ -562,7 +607,8 @@ function globe(){
  function loop(t){if(!vis)return;frame(t);if(!RM)requestAnimationFrame(loop)}
  requestAnimationFrame(loop);if(RM)setTimeout(()=>frame(performance.now()),100);
 }
-try{globe()}catch(e){$('#globe').parentElement.style.display='none';$('.stage').style.gridTemplateColumns='1fr'}
+const noGlobe=()=>{$('#globe').parentElement.style.display='none';$('.stage').style.gridTemplateColumns='1fr'};
+const lz=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;lz.disconnect();const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';sc.onload=()=>{try{globe()}catch(e){noGlobe()}};sc.onerror=noGlobe;document.head.appendChild(sc)},{rootMargin:'200px'});lz.observe($('#picker'));
 }
 </script>
 </body>
